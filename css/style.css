@@ -1,3 +1,8 @@
+body{
+  font-family: "Montserrat", sans-serif;
+}
+
+
 .navigation_bar ul li a{
     text-transform: uppercase;
     font-size: 16px;
@@ -38,4 +43,31 @@
 }
 #promotion .promotion-content{
     background-color: #fff;
+}
+
+
+.promotion-text h3{
+    text-transform: uppercase;
+}
+.offer-wrapper h3{
+    text-transform: uppercase;
+}
+
+.section-image-one{
+    background-image: url(../images/block-5.jpg.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+.section-image-two{
+    background-image: url(../images/block-4.jpg.jpeg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+
+.icon i{
+    font-size: 25px;
 }
