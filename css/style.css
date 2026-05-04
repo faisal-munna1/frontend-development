@@ -35,13 +35,7 @@
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
-    color: #fff;
 }
-#promotion .{
-    background-image:
-        url("../images/bg-15.jpg.jpeg");
-    background-position: center;
-    background-size: cover;
-    background-repeat: no-repeat;
-    color: #fff;
+#promotion .promotion-content{
+    background-color: #fff;
 }
